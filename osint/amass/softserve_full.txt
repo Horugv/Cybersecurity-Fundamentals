@@ -1,0 +1,77 @@
+mail.softserveinc.com 195.160.232.17
+search.softserveinc.com 45.60.65.61
+cdnssinc-prod.softserveinc.com 45.60.65.61
+lv-uc-edge1.softserveinc.com 195.160.232.50
+mailout2.softserveinc.com 149.7.27.7
+svnnew.softserveinc.com 195.160.232.93
+slm.softserveinc.com 45.60.108.61
+lv-cryptogw-test.softserveinc.com 195.160.235.40
+sq.softserveinc.com 45.60.65.61
+flamenco.softserveinc.com 195.160.232.99
+metrics.softserveinc.com 45.60.65.61
+app-prod-cws-opti.softserveinc.com 20.118.56.16
+msteamsvgw-dc1.softserveinc.com 195.160.233.35
+opentech.softserveinc.com 45.60.65.61
+fra-uc-edge2.softserveinc.com 195.160.234.133
+opensource.softserveinc.com 45.60.63.61
+demo.softserveinc.com 54.194.41.141
+openeyes.softserveinc.com 4.207.244.96
+app.softserveinc.com 45.60.65.61
+ns.softserveinc.com 195.160.232.20
+www.career.softserveinc.com 20.84.205.23
+cherwell.softserveinc.com 20.238.197.81
+qad-support.softserveinc.com 168.119.112.14
+swftp.softserveinc.com 195.160.232.89
+moodle.edu.softserveinc.com 195.160.232.122
+palm.softserveinc.com 195.160.232.114
+ns3.softserveinc.com 195.160.234.169
+esign.softserveinc.com 91.208.194.16
+fra-uc-edge1.softserveinc.com 195.160.234.132
+mail2.softserveinc.com 195.160.232.35
+ums.softserveinc.com 195.160.234.174
+career.softserveinc.com 45.60.65.61
+svn.softserveinc.com 195.160.232.93
+mail6.softserveinc.com 195.160.234.67
+air.softserveinc.com 18.198.114.58
+bigimage.softserveinc.com 70.32.109.22
+ns2.softserveinc.com 52.33.140.131
+mailout.softserveinc.com 195.160.232.25
+mail3.softserveinc.com 52.33.140.131
+helpdesk.softserveinc.com 45.60.65.61
+www.softserveinc.com 45.60.65.61
+qr.softserveinc.com 52.17.171.54
+mail4.softserveinc.com 195.160.232.19
+united.softserveinc.com 20.84.205.23
+career-stage.softserveinc.com 195.160.232.107
+mail5.softserveinc.com 195.160.234.65
+manage.softserveinc.com 45.60.65.61
+app-dr-cws-opti.softserveinc.com 20.119.155.3
+
+OWASP Amass Project v5.1.1                  https://github.com/owasp-amass/amass
+--------------------------------------------------------------------------------
+48 names discovered
+--------------------------------------------------------------------------------
+ASN: 28776 - AS28776 - SOFTSERVE-AS
+	149.7.27.0/24     	1    Subdomain Name(s)
+	195.160.235.0/24  	1    Subdomain Name(s)
+	195.160.232.0/22  	16   Subdomain Name(s)
+	195.160.232.0/24  	4    Subdomain Name(s)
+ASN: 19551 - AS19551 - INCAPSULA
+	45.60.65.0/24     	10   Subdomain Name(s)
+	45.60.108.0/24    	1    Subdomain Name(s)
+	45.60.63.0/24     	1    Subdomain Name(s)
+ASN: 8075 - AS8068 - MICROSOFT-CORP-MSN-AS-BLOCK
+	20.192.0.0/10     	1    Subdomain Name(s)
+	20.64.0.0/10      	4    Subdomain Name(s)
+	4.192.0.0/12      	1    Subdomain Name(s)
+ASN: 16509 - AS16509 - AMAZON-02
+	54.194.0.0/16     	1    Subdomain Name(s)
+	18.198.0.0/15     	1    Subdomain Name(s)
+	52.32.0.0/14      	2    Subdomain Name(s)
+	52.16.0.0/15      	1    Subdomain Name(s)
+ASN: 24940 - AS24940 - HETZNER-AS
+	168.119.0.0/16    	1    Subdomain Name(s)
+ASN: 47900 - AS47900 - AMSOFT-AS
+	91.208.194.0/24   	1    Subdomain Name(s)
+ASN: 398101 - AS398101 - GO-DADDY-COM-LLC
+	70.32.96.0/20     	1    Subdomain Name(s)

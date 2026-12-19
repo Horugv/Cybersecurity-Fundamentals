@@ -1,0 +1,27 @@
+10 softserveinc-com.mail.protection.outlook.com.
+"box-domain-verification=b9240e3e48bce75651cd90d3926fe3e0453d84a5e5cafa5076f0669ff29a2d84"
+"globalsign-domain-verification=201CE80F0D258AF8FFD3EDE4767C17D4"
+"r5g490cq2vba6vger35jgivbmf"
+"MS=ms57175556"
+"anthropic-domain-verification-5rhxtx=PlcxTnGRj2iSpHHewUdLjUQDd"
+"openai-domain-verification=dv-XWdWNH1h4eplrAmPb6Ve9Wua"
+"globalsign-domain-verification=F3E79DAC2380F3D4652E3B29337E07F6"
+"docusign=ebb36be3-1462-4e00-85f4-5843795f12ca"
+"ZOOM_verify_GKONI6E_SbqLN151Tl27ZQ"
+"msfpkey=3zx0u6c0c88mm4c5cyb2xt4ne"
+"apple-domain-verification=3EWPCYgwD0xYSZOW"
+"docker-verification=1894106a-dc98-4262-890c-b65902c84f17"
+"miro-verification=99f39905a717c00b208f0a4041dd2e3b96f1eb74"
+"cursor-domain-verification-efsq67=ngxgkggKKaLUeOFiFUoN8rwcz"
+"google-site-verification=fyQ7eB5i_pmCdAbgo3ThQhXXvPrvbaIItGJIBR1TVmA"
+"remote-domain-verification=4c012903-aa2c-4fd3-8f87-2b7dd4b763d2"
+"ciscocidomainverification=c162d7e63edee08106c518a7f781d106ccd772a70b92b3a56b9e530e51dd8eb"
+"vmware-cloud-verification-f363a468-9f81-47bf-94c4-3b2013956cc1"
+"google-site-verification=zAjxZb35Gu6X6XM8fEA65aHxPo_P4hpAiaN2IM5nSBQ"
+"stripe-verification=B053B383E0368B73BB9F82A79693BE05D16D682F6BAC3B22EB26AA039AB4531F"
+"v=spf1 ip4:195.160.232.25 ip4:149.7.27.7 ip4:195.160.234.181 ip4:195.160.234.204 ip4:195.160.234.117 ip4:195.160.232.126 include:spf.protection.outlook.com include:servers.mcsv.net mx mx:softserveinc.com" " ip4:3.67.74.104 ip4:3.121.121.17 ip4:3.121.25.35 ip4:195.160.234.175 ip4:195.160.234.188 include:amazonses.com include:mxsspf.sendpulse.com -all"
+"atlassian-domain-verification=RwvasVXp0vN2TbXyXwGqnQtK4ExgbNyj5ugqW6fERr8Ches93TiClHU0SsCZKP9f"
+"jamf-site-verification=eOvVZ6a7zSmRv2UlyksgEA"
+ns.softserveinc.com.
+ns3.softserveinc.com.
+ns2.softserveinc.com.

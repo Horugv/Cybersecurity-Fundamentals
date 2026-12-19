@@ -1,0 +1,24 @@
+Top 10 Results for Facet: country
+US                                   164
+FR                                    54
+DE                                    51
+BR                                    45
+JP                                    25
+IE                                    22
+FI                                    21
+GB                                    14
+NL                                    13
+PL                                    13
+
+Top 10 Results for Facet: org
+Hetzner Online GmbH                   38
+OVH SAS                               38
+Amazon.com, Inc.                      32
+Amazon Technologies Inc.              31
+DigitalOcean, LLC                     27
+Microsoft Corporation                 21
+Amazon Data Services Northern Virginia          17
+Google LLC                            12
+AWS Asia Pacific (Seoul) Region           7
+FPH "Kabos" Wojciech Bochenek           7
+
