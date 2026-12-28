@@ -1,0 +1,5 @@
+# Local rules used in the laboratory (SID 10001–10004). Matching alerts verified in supplied logs.
+alert http any any -> any any (msg:"do not read gossip during work"; flow:to_client,established; classtype:policy-violation; sid:10001; rev:1;)
+alert icmp any any -> any any (msg:"finally pinged"; sid:10002; rev:1;)
+alert http $HOME_NET any -> any any (msg:"LAB HTTP test path"; flow:established,to_server; http.uri; content:"/suricata-lab-check"; sid:10003; rev:1;)
+alert dns $HOME_NET any -> any any (msg:"LAB DNS test query"; dns.query; content:"suricata-lab.invalid"; nocase; sid:10004; rev:1;)

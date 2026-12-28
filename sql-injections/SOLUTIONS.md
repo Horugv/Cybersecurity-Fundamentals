@@ -47,3 +47,11 @@ TO unauthorized_user;
 
 (screenshots/09-availability.png)
 
+
+### SQL Advanced injection
+
+## 1. 
+
+injection-advanced-screenshots/01_union.png
+
+##
